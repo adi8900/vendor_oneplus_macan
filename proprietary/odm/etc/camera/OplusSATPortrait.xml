@@ -336,6 +336,62 @@
             </Link>
         </Port>
         <Port>
+            <PortId>RAWOutPort_RAWMiddle</PortId>
+            <Type>PortType_Image</Type>
+            <CameraId>LogicalId</CameraId>
+            <Link>
+                <PruneInfo>
+                    <PruneType>PruneType_StreamType</PruneType>
+                    <PruneRule>PruneRuleRAWMiddle</PruneRule>
+                </PruneInfo>
+                <PeerIdentifier>
+                    <Target>TARGET_BUFFER_RAWMiddle</Target>
+                </PeerIdentifier>
+            </Link>
+        </Port>
+        <Port>
+            <PortId>RAWOutPort_RAWMiddle0</PortId>
+            <Type>PortType_Image</Type>
+            <CameraId>LogicalId</CameraId>
+            <Link>
+                <PruneInfo>
+                    <PruneType>PruneType_StreamType</PruneType>
+                    <PruneRule>PruneRuleRAWMiddle</PruneRule>
+                </PruneInfo>
+                <PeerIdentifier>
+                    <Target>TARGET_BUFFER_RAWMiddle</Target>
+                </PeerIdentifier>
+            </Link>
+        </Port>
+        <Port>
+            <PortId>RAWOutPort_RAWMiddle1</PortId>
+            <Type>PortType_Image</Type>
+            <CameraId>0</CameraId>
+            <Link>
+                <PruneInfo>
+                    <PruneType>PruneType_StreamType</PruneType>
+                    <PruneRule>PruneRuleRAWMiddle</PruneRule>
+                </PruneInfo>
+                <PeerIdentifier>
+                    <Target>TARGET_BUFFER_RAWMiddle</Target>
+                </PeerIdentifier>
+            </Link>
+        </Port>
+        <Port>
+            <PortId>RAWOutPort_RAWMiddle2</PortId>
+            <Type>PortType_Image</Type>
+            <CameraId>0</CameraId>
+            <Link>
+                <PruneInfo>
+                    <PruneType>PruneType_StreamType</PruneType>
+                    <PruneRule>PruneRuleRAWMiddle</PruneRule>
+                </PruneInfo>
+                <PeerIdentifier>
+                    <Target>TARGET_BUFFER_RAWMiddle</Target>
+                </PeerIdentifier>
+            </Link>
+        </Port>
+        <Port>
             <PortId>RAWOutPort_RAWShort</PortId>
             <Type>PortType_Image</Type>
             <CameraId>0</CameraId>

@@ -269,7 +269,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/macan/proprietary/odm/etc/camera/capture_bokeh_params.json:$(TARGET_COPY_OUT_ODM)/etc/camera/capture_bokeh_params.json \
     vendor/oneplus/macan/proprietary/odm/etc/camera/capture_lutportrait_params.json:$(TARGET_COPY_OUT_ODM)/etc/camera/capture_lutportrait_params.json \
     vendor/oneplus/macan/proprietary/odm/etc/camera/capture_neonportrait_params.json:$(TARGET_COPY_OUT_ODM)/etc/camera/capture_neonportrait_params.json \
-    vendor/oneplus/macan/proprietary/odm/etc/camera/cfr_bin/CFR_OPlus_EF017_UW_snapshot.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/cfr_bin/CFR_OPlus_EF017_UW_snapshot.bin \
     vendor/oneplus/macan/proprietary/odm/etc/camera/cfr_bin/CFR_macanExMain.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/cfr_bin/CFR_macanExMain.bin \
     vendor/oneplus/macan/proprietary/odm/etc/camera/cfr_bin/CFR_macanExWide.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/cfr_bin/CFR_macanExWide.bin \
     vendor/oneplus/macan/proprietary/odm/etc/camera/cfr_bin/CFR_macanMain.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/cfr_bin/CFR_macanMain.bin \
@@ -856,6 +855,14 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/macan/proprietary/odm/etc/camera/video_MLFT_Post_Tele.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_MLFT_Post_Tele.json \
     vendor/oneplus/macan/proprietary/odm/etc/camera/video_MLFT_Post_Ultra_Tele.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_MLFT_Post_Ultra_Tele.json \
     vendor/oneplus/macan/proprietary/odm/etc/camera/video_MLFT_Post_Wide.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_MLFT_Post_Wide.json \
+    vendor/oneplus/macan/proprietary/odm/etc/camera/video_dehaze.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_dehaze.json \
+    vendor/oneplus/macan/proprietary/odm/etc/camera/video_facelut_aiccm_main.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_facelut_aiccm_main.json \
+    vendor/oneplus/macan/proprietary/odm/etc/camera/video_facelut_aiccm_tele.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_facelut_aiccm_tele.json \
+    vendor/oneplus/macan/proprietary/odm/etc/camera/video_facelut_aiccm_wide.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_facelut_aiccm_wide.json \
+    vendor/oneplus/macan/proprietary/odm/etc/camera/video_facelut_main.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_facelut_main.json \
+    vendor/oneplus/macan/proprietary/odm/etc/camera/video_facelut_tele.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_facelut_tele.json \
+    vendor/oneplus/macan/proprietary/odm/etc/camera/video_facelut_ultra_tele.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_facelut_ultra_tele.json \
+    vendor/oneplus/macan/proprietary/odm/etc/camera/video_facelut_wide.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_facelut_wide.json \
     vendor/oneplus/macan/proprietary/odm/etc/camera/wide_inv_padding_mapxy_33x25.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/wide_inv_padding_mapxy_33x25.bin \
     vendor/oneplus/macan/proprietary/odm/etc/camera/wide_padding_mapxy_33x25.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/wide_padding_mapxy_33x25.bin \
     vendor/oneplus/macan/proprietary/odm/etc/display/qdcm_calib_data_AA607_P_7_A0020_dsc_cmd_mode_panel.json:$(TARGET_COPY_OUT_ODM)/etc/display/qdcm_calib_data_AA607_P_7_A0020_dsc_cmd_mode_panel.json \
@@ -915,6 +922,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/macan/proprietary/odm/etc/spatializer/SPK_MOVIE_lvl7.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/SPK_MOVIE_lvl7.bin \
     vendor/oneplus/macan/proprietary/odm/etc/spatializer/SPK_MOVIE_lvl8.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/SPK_MOVIE_lvl8.bin \
     vendor/oneplus/macan/proprietary/odm/etc/spatializer/SPK_MOVIE_lvl9.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/SPK_MOVIE_lvl9.bin \
+    vendor/oneplus/macan/proprietary/odm/etc/static_lut_bt2020_to_sRGB_mm.cube:$(TARGET_COPY_OUT_ODM)/etc/static_lut_bt2020_to_sRGB_mm.cube \
     vendor/oneplus/macan/proprietary/odm/etc/usecaseKvManager.xml:$(TARGET_COPY_OUT_ODM)/etc/usecaseKvManager.xml \
     vendor/oneplus/macan/proprietary/odm/etc/wifi/wcn7750/bdwlan.b0a:$(TARGET_COPY_OUT_ODM)/etc/wifi/wcn7750/bdwlan.b0a \
     vendor/oneplus/macan/proprietary/odm/etc/wifi/wcn7750/bdwlan.b0e:$(TARGET_COPY_OUT_ODM)/etc/wifi/wcn7750/bdwlan.b0e \
@@ -1257,7 +1265,12 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/macan/proprietary/vendor/lib64/camera/lighthousefront_1.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/lighthousefront_1.pb \
     vendor/oneplus/macan/proprietary/vendor/lib64/camera/macanExFront_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/macanExFront_4.pb \
     vendor/oneplus/macan/proprietary/vendor/lib64/camera/macanFront_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/macanFront_4.pb \
+    vendor/oneplus/macan/proprietary/vendor/lib64/camera/mariofront_3.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/mariofront_3.pb \
     vendor/oneplus/macan/proprietary/vendor/lib64/camera/qfdserviceconfig.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/qfdserviceconfig.bin \
+    vendor/oneplus/macan/proprietary/vendor/lib64/camera/redalertfront_3.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/redalertfront_3.pb \
+    vendor/oneplus/macan/proprietary/vendor/lib64/camera/starcraftExFront_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/starcraftExFront_4.pb \
+    vendor/oneplus/macan/proprietary/vendor/lib64/camera/starcraftFront_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/starcraftFront_4.pb \
+    vendor/oneplus/macan/proprietary/vendor/lib64/camera/starcraftrfront_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/starcraftrfront_4.pb \
     vendor/oneplus/macan/proprietary/vendor/lib64/camera/swangoosefrontmain_3.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/swangoosefrontmain_3.pb \
     vendor/oneplus/macan/proprietary/vendor/lib64/camera/swangoosefrontsub_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/swangoosefrontsub_4.pb \
     vendor/oneplus/macan/proprietary/vendor/lib64/camera/u9bfront_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/u9bfront_4.pb \
@@ -1504,6 +1517,7 @@ PRODUCT_PACKAGES += \
     libcolor-default \
     libcom.qti.chinodeutils \
     libdepthcomputation \
+    libdscaalgo \
     libeepromcutter \
     libhcsutils_vendor \
     libhdr10plus \
@@ -1591,6 +1605,7 @@ PRODUCT_PACKAGES += \
     libQnnHtpPrepare.aiframe \
     libQnnHtpV81Stub.aiframe \
     libQnnSystem.aiframe \
+    libaiboost_litert \
     libaiboost_qnn_external_delegate.aiframe \
     libqcom_llm \
     libtransformer_lite \
@@ -1608,6 +1623,7 @@ PRODUCT_PACKAGES += \
     com.oplus.node.sstabphoto \
     com.oplus.node.sstabrealt \
     com.oplus.node.videoainr \
+    com.oplus.node.videodehaze \
     com.oplus.node.videomlft \
     com.oplus.stats.aec \
     com.oplus.stats.af \
@@ -1616,6 +1632,7 @@ PRODUCT_PACKAGES += \
     libcamxoemsatsoftwarefusionwrapper \
     libcamxoemsatwrapper \
     com.oplus.mcx.linearmapper \
+    com.oplus.node.previewdefognode \
     lib2DSlender \
     libAECParamParser \
     libAF \
@@ -1642,6 +1659,7 @@ PRODUCT_PACKAGES += \
     libImageWarpMask \
     libImplicitWatermark \
     libMNN \
+    libMetaSDK \
     libODNN \
     libOPAlgoCamAIBeautyBodyDetection \
     libOPAlgoCamAiBeautyFaceRetouchCn \
@@ -1671,6 +1689,8 @@ PRODUCT_PACKAGES += \
     libSuperRaw \
     libUpScale \
     libVideoAIProc \
+    libVideoDehaze \
+    libVideoFaceLUT \
     libVideoMLFT \
     libWaterMark \
     lib_geofencing \
@@ -1743,6 +1763,7 @@ PRODUCT_PACKAGES += \
     libmvgcommon \
     libmvgfusion \
     libocai_to_oprec_wrapper \
+    libocam_hmbird \
     libocce3a \
     libocompression \
     libomp \

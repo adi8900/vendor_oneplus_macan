@@ -254,7 +254,8 @@
             "com.tencent.mm.plugin.appbrand.ui.AppBrandUI03",
             "com.tencent.mm.plugin.appbrand.ui.AppBrandUI04",
             "com.tencent.mm.plugin.flash.FaceFlashUI",
-            "com.tencent.mm.plugin.flash.action.FaceFlashActionUI"
+            "com.tencent.mm.plugin.flash.action.FaceFlashActionUI",
+            "com.tencent.cloud.huiyan.activities.MainAuthActivity"
         ],
         "app_enable_fb_activity": [
             "com.tencent.mm.ui.LauncherUI",

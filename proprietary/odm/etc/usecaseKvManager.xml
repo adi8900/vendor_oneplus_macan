@@ -1381,6 +1381,12 @@
                 <!-- DEVICEPP_TX - DEVICEPP_TX_VOIP_ISOLATION -->
                 <graph_kv key="0xAD000000" value="0xAD000108"/>
             </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOIP_TX" CustomConfig="voip_enhance">
+                <!-- DEVICETX - HANDSETMIC -->
+                <graph_kv key="0xA3000000" value="0xA3000004"/>
+                <!-- DEVICEPP_TX - DEVICEPP_TX_VOIP_ENHANCE -->
+                <graph_kv key="0xAD000000" value="0xAD00010B"/>
+            </keys_and_values>
             <keys_and_values StreamType="PAL_STREAM_VOICE_UI"
                 DevicePPType="DUAL_HANDSET_MIC_48KHZ_16BIT_FFECNS">
                 <!-- DEVICETX - HANDSETMIC -->
@@ -1514,6 +1520,12 @@
                 <graph_kv key="0xA3000000" value="0xA3000001"/>
                 <!-- DEVICEPP_TX - DEVICEPP_TX_VOIP_ISOLATION -->
                 <graph_kv key="0xAD000000" value="0xAD000108"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_VOIP_TX" CustomConfig="voip_enhance">
+                <!-- DEVICETX - SPEAKER_MIC -->
+                <graph_kv key="0xA3000000" value="0xA3000001"/>
+                <!-- DEVICEPP_TX - DEVICEPP_TX_VOIP_ENHANCE -->
+                <graph_kv key="0xAD000000" value="0xAD00010B"/>
             </keys_and_values>
             <keys_and_values StreamType="PAL_STREAM_LOOPBACK" SubType="PAL_STREAM_LOOPBACK_HFP_TX">
                 <!-- DEVICETX - SPEAKER_MIC -->
