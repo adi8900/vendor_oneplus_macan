@@ -872,7 +872,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/macan/proprietary/odm/etc/horae/horae_target.conf:$(TARGET_COPY_OUT_ODM)/etc/horae/horae_target.conf \
     vendor/oneplus/macan/proprietary/odm/etc/init/dvs-aidl-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/dvs-aidl-service.rc \
     vendor/oneplus/macan/proprietary/odm/etc/init/init.audio.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.audio.rc \
-    vendor/oneplus/macan/proprietary/odm/etc/init/init.camera_debug_ui.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.camera_debug_ui.rc \
     vendor/oneplus/macan/proprietary/odm/etc/init/init.camera_process.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.camera_process.rc \
     vendor/oneplus/macan/proprietary/odm/etc/init/init.camera_upate.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.camera_upate.rc \
     vendor/oneplus/macan/proprietary/odm/etc/init/vendor.oplus.hardware.cammidasservice-V1-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.cammidasservice-V1-service.rc \
@@ -948,16 +947,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/macan/proprietary/odm/firmware/secure_ta/alipay.b07:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/alipay.b07 \
     vendor/oneplus/macan/proprietary/odm/firmware/secure_ta/alipay.b08:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/alipay.b08 \
     vendor/oneplus/macan/proprietary/odm/firmware/secure_ta/alipay.mdt:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/alipay.mdt \
-    vendor/oneplus/macan/proprietary/odm/firmware/secure_ta/antdtx.b00:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/antdtx.b00 \
-    vendor/oneplus/macan/proprietary/odm/firmware/secure_ta/antdtx.b01:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/antdtx.b01 \
-    vendor/oneplus/macan/proprietary/odm/firmware/secure_ta/antdtx.b02:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/antdtx.b02 \
-    vendor/oneplus/macan/proprietary/odm/firmware/secure_ta/antdtx.b03:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/antdtx.b03 \
-    vendor/oneplus/macan/proprietary/odm/firmware/secure_ta/antdtx.b04:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/antdtx.b04 \
-    vendor/oneplus/macan/proprietary/odm/firmware/secure_ta/antdtx.b05:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/antdtx.b05 \
-    vendor/oneplus/macan/proprietary/odm/firmware/secure_ta/antdtx.b06:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/antdtx.b06 \
-    vendor/oneplus/macan/proprietary/odm/firmware/secure_ta/antdtx.b07:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/antdtx.b07 \
-    vendor/oneplus/macan/proprietary/odm/firmware/secure_ta/antdtx.b08:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/antdtx.b08 \
-    vendor/oneplus/macan/proprietary/odm/firmware/secure_ta/antdtx.mdt:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/antdtx.mdt \
     vendor/oneplus/macan/proprietary/odm/firmware/tfa98xx.cnt:$(TARGET_COPY_OUT_ODM)/firmware/tfa98xx.cnt \
     vendor/oneplus/macan/proprietary/odm/firmware/tp/macan/GloveDetect.tflite:$(TARGET_COPY_OUT_ODM)/firmware/tp/macan/GloveDetect.tflite \
     vendor/oneplus/macan/proprietary/odm/firmware/tp/macan/libIfp.so:$(TARGET_COPY_OUT_ODM)/firmware/tp/macan/libIfp.so \
@@ -1005,13 +994,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/macan/proprietary/odm/firmware/uff_spi.b07:$(TARGET_COPY_OUT_ODM)/firmware/uff_spi.b07 \
     vendor/oneplus/macan/proprietary/odm/firmware/uff_spi.b08:$(TARGET_COPY_OUT_ODM)/firmware/uff_spi.b08 \
     vendor/oneplus/macan/proprietary/odm/firmware/uff_spi.mdt:$(TARGET_COPY_OUT_ODM)/firmware/uff_spi.mdt \
-    vendor/oneplus/macan/proprietary/odm/firmware/ufs/SAMSUNG-KLUEG4RHHF-F0G1.bin:$(TARGET_COPY_OUT_ODM)/firmware/ufs/SAMSUNG-KLUEG4RHHF-F0G1.bin \
-    vendor/oneplus/macan/proprietary/odm/firmware/ufs/SAMSUNG-KLUFG4NHHB-F0G1.bin:$(TARGET_COPY_OUT_ODM)/firmware/ufs/SAMSUNG-KLUFG4NHHB-F0G1.bin \
-    vendor/oneplus/macan/proprietary/odm/firmware/ufs/SAMSUNG-KLUGG8NHKB-F0H1.bin:$(TARGET_COPY_OUT_ODM)/firmware/ufs/SAMSUNG-KLUGG8NHKB-F0H1.bin \
-    vendor/oneplus/macan/proprietary/odm/firmware/ufs/SKhynix-HN8T171EJKX151.bin:$(TARGET_COPY_OUT_ODM)/firmware/ufs/SKhynix-HN8T171EJKX151.bin \
-    vendor/oneplus/macan/proprietary/odm/firmware/ufs/SKhynix-HN8T271EJKX152.bin:$(TARGET_COPY_OUT_ODM)/firmware/ufs/SKhynix-HN8T271EJKX152.bin \
-    vendor/oneplus/macan/proprietary/odm/firmware/ufs/move_target_ufs_fw_to_oplusreserve1.sh:$(TARGET_COPY_OUT_ODM)/firmware/ufs/move_target_ufs_fw_to_oplusreserve1.sh \
-    vendor/oneplus/macan/proprietary/odm/firmware/ufs/ufs_version_config.xml:$(TARGET_COPY_OUT_ODM)/firmware/ufs/ufs_version_config.xml \
     vendor/oneplus/macan/proprietary/odm/lib64/bm6a81v04s14n00.sm8845.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n00.sm8845.bin \
     vendor/oneplus/macan/proprietary/odm/lib64/bm6a81v04s14n01.sm8845.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n01.sm8845.bin \
     vendor/oneplus/macan/proprietary/odm/lib64/bm6a81v04s14n02.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n02.bin \
@@ -1217,107 +1199,21 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/macan/proprietary/vendor/lib64/camera/camxfl300v2indices.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/camxfl300v2indices.bin \
     vendor/oneplus/macan/proprietary/vendor/lib64/camera/camxflcustom300indices.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/camxflcustom300indices.bin \
     vendor/oneplus/macan/proprietary/vendor/lib64/camera/chifdnodeconfig.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/chifdnodeconfig.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.netrani.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.chi.featurecompatibilityspecification.netrani.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.skyros.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.chi.featurecompatibilityspecification.skyros.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm7750.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm7750.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm8750.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm8750.bin \
     vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm8850.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm8850.bin \
     vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.ofe.profiledb.default.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.ofe.profiledb.default.bin \
     vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.ofe.profiledb.sm8850.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.ofe.profiledb.sm8850.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.sensormodule.qtech_imx766_lpai_ois.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qtech_imx766_lpai_ois.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.sensormodule.qtech_imx766_ois.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qtech_imx766_ois.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.sensormodule.qtech_imx858.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qtech_imx858.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.sensormodule.qtech_s5kjn5.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qtech_s5kjn5.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.sensormodule.qtech_s5kjn5_sm8845.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qtech_s5kjn5_sm8845.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.sensormodule.qti_tpg0.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qti_tpg0.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.sensormodule.qti_tpg1.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qti_tpg1.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.sensormodule.qti_tpg2.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qti_tpg2.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.sensormodule.shinetech_ov32c4c.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.shinetech_ov32c4c.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.sensormodule.sony_imx888.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.sony_imx888.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.sensorsocmap.socid_map.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensorsocmap.socid_map.bin \
     vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.tuned.default.canoe.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.default.canoe.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.tuned.molokai_default.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.molokai_default.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.tuned.molokai_qtech_imx766.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.molokai_qtech_imx766.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.tuned.molokai_qtech_imx858.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.molokai_qtech_imx858.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.tuned.molokai_qtech_s5kjn5.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.molokai_qtech_s5kjn5.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.tuned.molokai_shinetech_ov32c.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.molokai_shinetech_ov32c.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.tuned.molokai_sony_imx888.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.molokai_sony_imx888.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.tuned.molokai_tpg.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.molokai_tpg.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.tuned.molokai_tpg2.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.molokai_tpg2.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.tuned.qtech_imx766.canoe.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.qtech_imx766.canoe.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.tuned.qtech_imx858.canoe.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.qtech_imx858.canoe.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.tuned.qtech_s5kjn5.canoe.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.qtech_s5kjn5.canoe.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.tuned.shinetech_ov32c.canoe.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.shinetech_ov32c.canoe.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.tuned.sony_imx888.canoe.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.sony_imx888.canoe.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.tuned.tpg.art.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.tpg.art.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.tuned.tpg.canoe.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.tpg.canoe.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/com.qti.tuned.tpg2.canoe.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.tpg2.canoe.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/fairladyExfront_3.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fairladyExfront_3.pb \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/fairladyfront_3.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fairladyfront_3.pb \
     vendor/oneplus/macan/proprietary/vendor/lib64/camera/fdconfigoffline.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigoffline.bin \
     vendor/oneplus/macan/proprietary/vendor/lib64/camera/fdconfigpreview.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigpreview.bin \
     vendor/oneplus/macan/proprietary/vendor/lib64/camera/fdconfigpreviewlite.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigpreviewlite.bin \
     vendor/oneplus/macan/proprietary/vendor/lib64/camera/fdconfigsecure.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigsecure.bin \
     vendor/oneplus/macan/proprietary/vendor/lib64/camera/fdconfigvideo.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigvideo.bin \
     vendor/oneplus/macan/proprietary/vendor/lib64/camera/fdconfigvideolite.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigvideolite.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/infinitifront_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/infinitifront_4.pb \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/lafafront_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/lafafront_4.pb \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/lighthousefront_1.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/lighthousefront_1.pb \
     vendor/oneplus/macan/proprietary/vendor/lib64/camera/macanExFront_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/macanExFront_4.pb \
     vendor/oneplus/macan/proprietary/vendor/lib64/camera/macanFront_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/macanFront_4.pb \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/mariofront_3.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/mariofront_3.pb \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/qfdserviceconfig.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/qfdserviceconfig.bin \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/redalertfront_3.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/redalertfront_3.pb \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/starcraftExFront_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/starcraftExFront_4.pb \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/starcraftFront_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/starcraftFront_4.pb \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/starcraftrfront_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/starcraftrfront_4.pb \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/swangoosefrontmain_3.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/swangoosefrontmain_3.pb \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/swangoosefrontsub_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/swangoosefrontsub_4.pb \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/u9bfront_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/u9bfront_4.pb \
-    vendor/oneplus/macan/proprietary/vendor/lib64/camera/u9front_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/u9front_4.pb
+    vendor/oneplus/macan/proprietary/vendor/lib64/camera/qfdserviceconfig.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/qfdserviceconfig.bin
 
 PRODUCT_PACKAGES += \
-    com.qti.eeprom.gt24p128c2csli_imx766 \
-    com.qti.eeprom.irs2381c_polar \
-    com.qti.eeprom.p24c256c_imx766 \
-    com.qti.eeprom.truly_cmb433 \
-    com.qti.ois.bu63169gwz \
-    com.qti.ois.dw9784 \
-    com.qti.sensor.imx362 \
-    com.qti.sensor.imx363 \
-    com.qti.sensor.imx376 \
-    com.qti.sensor.imx386 \
-    com.qti.sensor.imx476 \
-    com.qti.sensor.imx481 \
-    com.qti.sensor.imx519 \
-    com.qti.sensor.imx563 \
-    com.qti.sensor.imx576 \
-    com.qti.sensor.imx586 \
-    com.qti.sensor.imx588 \
-    com.qti.sensor.imx686 \
-    com.qti.sensor.imx688 \
-    com.qti.sensor.imx766 \
-    com.qti.sensor.imx858 \
-    com.qti.sensor.imx888 \
-    com.qti.sensor.max7366_6dof \
-    com.qti.sensor.max7366_eyetrack \
-    com.qti.sensor.max7366_ov6211 \
-    com.qti.sensor.max7366_ov9282 \
-    com.qti.sensor.ov13855 \
-    com.qti.sensor.ov32c4c \
-    com.qti.sensor.ov64b40 \
-    com.qti.sensor.ov7251 \
-    com.qti.sensor.s5k2l7 \
-    com.qti.sensor.s5k2x5sp \
-    com.qti.sensor.s5k33dxx \
-    com.qti.sensor.s5k3m5 \
-    com.qti.sensor.s5k3p9 \
-    com.qti.sensor.s5k4h7 \
-    com.qti.sensor.s5k5e9yu05 \
-    com.qti.sensor.s5k5e9yx04 \
-    com.qti.sensor.s5khp1s \
-    com.qti.sensor.s5kjd1sp \
-    com.qti.sensor.s5kjn5 \
     com.qti.eisv2 \
     com.qti.eisv3 \
     com.qti.hvx.addconstant \
@@ -1502,7 +1398,6 @@ PRODUCT_PACKAGES += \
     libcamxofeswl \
     libcamxqsatalgo \
     libcamxsettingsmanager \
-    libcamxsocketclientutil \
     libcamxsocketserverutil \
     libcamxswispiqmodule \
     libcamxswlipedriver \
@@ -1518,7 +1413,6 @@ PRODUCT_PACKAGES += \
     libcom.qti.chinodeutils \
     libdepthcomputation \
     libdscaalgo \
-    libeepromcutter \
     libhcsutils_vendor \
     libhdr10plus \
     libhdr_stub \
